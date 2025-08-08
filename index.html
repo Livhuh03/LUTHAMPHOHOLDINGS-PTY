@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luthampho Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="images/d3.jpeg" alt="Logo" class="logo">
+        <nav>
+            <ul>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#cart">Cart</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="products">
+        <h2>Our Products</h2>
+        <input type="text" id="search" placeholder="Search products...">
+        <div class="filter">
+            <button onclick="filterProducts('all')">All</button>
+            <button onclick="filterProducts('dish')">Dishwasher</button>
+            <button onclick="filterProducts('bbath')">B'Bath & Shower</button>
+        </div>
+        <div class="product-grid">
+            <div class="product dish">
+                <img src="images/dishwasher.jpg" alt="Dishwasher">
+                <h4>Dishwasher</h4>
+                <p>R100</p>
+                <button onclick="addToCart('Dishwasher', 100)">Add to Cart</button>
+            </div>
+           
+            
+            <div class="product bbath">
+                <img src="images/b2.jpeg" alt="B'Bath 1">
+                <h4>B'Bath 1</h4>
+                <p>R70</p>
+                <button onclick="addToCart('B\'Bath 1', 70)">Add to Cart</button>
+            </div>
+            
+
+            <div class="product bbath">
+                <img src="i" alt="B'Bath 2">
+                <h4>B'Bath 2</h4>
+                <p>R70</p>
+                <button onclick="addToCart('B\'Bath 2', 70)">Add to Cart</button>
+            </div>
+            
+
+            
+        </div>
+    </section>
+
+    <section id="cart">
+        <h2>Your Cart</h2>
+        <div id="cart-items"></div>
+        <h3>Total: R<span id="total">0</span></h3>
+    </section>
+
+    <section id="contact">
+        <h2>Order / Contact Us</h2>
+        <form onsubmit="submitOrder(event)">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message or Order Details"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
